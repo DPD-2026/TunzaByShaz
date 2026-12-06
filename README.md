@@ -31,6 +31,6 @@ TunzaByShaz/
 └── images/
 ```
  
- 
+ ![TUNZA by Shaz](images/about/header.svg)
 
  
