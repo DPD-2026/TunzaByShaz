@@ -1,4 +1,4 @@
-# TUNZA by Shaz
+![TUNZA by Shaz logo](images/Common/tunzaLogo.svg)
  
 > A second life. A new statement.
  
