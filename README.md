@@ -1,7 +1,5 @@
 ![TUNZA by Shaz logo](images/Common/tunzaLogo.svg)
  
-> A second life. A new statement.
- 
 TUNZA by Shaz is a fashion brand that turns discarded clothing into bold, one of a kind pieces. It is inspired by the textile waste problem in Kenya. Built as part of the DPD-2026 school project, it is inspiration made for the company, not the actual company website.
  
 ## Pages
